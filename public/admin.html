@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventEase Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>EventEase Admin</h2>
+        <a href="index.html">Logout / Home</a>
+    </nav>
+</header>
+
+<main class="section">
+    <h1>Admin Dashboard</h1>
+    <p>Manage events and participant registrations.</p>
+
+    <h2>Create New Event</h2>
+    <form id="event-form">
+        <input type="text" id="event-title"
+            placeholder="Event Name" required>
+
+        <input type="text" id="event-description"
+            placeholder="Event Description" required>
+
+        <input type="date" id="event-date" required>
+
+        <input type="text" id="event-location"
+            placeholder="Event Location" required>
+
+        <button type="submit">Create Event</button>
+    </form>
+
+    <h2>Manage Events</h2>
+    <div id="admin-event-list">
+        <p>Events will appear here.</p>
+    </div>
+
+    <h2>Participant Registrations</h2>
+    <div id="participant-list">
+        <p>Participant details will appear here.</p>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 EventEase Admin Panel</p>
+</footer>
+
+</body>
+</html>
